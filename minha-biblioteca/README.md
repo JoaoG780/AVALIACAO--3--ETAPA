@@ -114,12 +114,3 @@ npm run typecheck   # verifica os tipos TypeScript
 | `react-native-safe-area-context`, `react-native-screens` | Dependências do Expo Router |
 | `expo-constants`, `expo-linking`, `expo-status-bar` | Utilitários do Expo |
 
-## Roteiro de demonstração
-
-1. Abrir o app → lista vazia com mensagem orientando o cadastro.
-2. Tocar em **+** → tentar salvar vazio (validação) → preencher, **tirar foto da capa** e cadastrar.
-3. Ver o livro na lista com a capa e os indicadores atualizados.
-4. Abrir os detalhes → trocar a situação para “Lendo” → **Editar** e alterar um campo.
-5. Excluir um livro (botão na tela de detalhes ou toque longo na lista).
-6. Fechar o app completamente e reabrir → os livros e as capas continuam lá.
-7. Negar a permissão da câmera para mostrar o tratamento do erro.
